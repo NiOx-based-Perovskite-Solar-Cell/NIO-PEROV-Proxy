@@ -31,3 +31,10 @@ portainer.nio-perov.com {
 	encode zstd gzip
 	reverse_proxy portainer:9443
 }
+
+
+# Wachawich Project
+fin.linklian.org {
+	encode zstd gzip
+	reverse_proxy portainer:3131
+}
